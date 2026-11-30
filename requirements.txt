@@ -1,6 +1,6 @@
 slack_bolt==1.30.0
 black==26.10.1
 isort==9.0.2
-pytz==2026.3.post1
+pytz==2026.6
 pre_commit==4.7.0
 pytest==9.2.0
